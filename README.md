@@ -178,19 +178,6 @@ Sistema de gestión de supermercados que integra el desarrollo de software, las 
   </tr>
 </table>
 
-<!-- Gráfica de actividad -->
-<h2 align="center">
-  📈 Actividad y contribuciones
-</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DHA-26&theme=tokyo-night&hide_border=true&area=true&custom_title=Mi%20actividad%20en%20GitHub" />
-</p>
-
-<!-- Trofeos de GitHub -->
-<h2 align="center">
-  🏆 Logros en GitHub
-</h2>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=DHA-26&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" />
@@ -238,8 +225,3 @@ Sistema de gestión de supermercados que integra el desarrollo de software, las 
 <!-- Separador horizontal degradado -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<!-- Créditos de la plantilla original -->
-<p align="center">
-  Diseño original inspirado en
-  <a href="https://github.com/1010nishant">1010nishant</a>.
-</p>
