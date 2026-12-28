@@ -51,7 +51,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=js,html" alt="My Skills" />
   </a>
 </p>
 
