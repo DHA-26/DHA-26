@@ -8,7 +8,7 @@
 </h1>
 
 <h3 align="center">
-  Estudiante de Ingeniería en Sistemas | Desarrollador de Software | Creador de DUBUBYTE
+  Estudiante de Ingeniería en Sistemas| Creador de DUBUBYTE (Emprendimiento Propio)
 </h3>
 
 <!-- Animación de texto -->
@@ -24,19 +24,18 @@
 <p align="center">
   La tecnología no consiste únicamente en escribir código.
   Se trata de comprender problemas, diseñar soluciones
-  y construir algo que genere valor.
+  y construir algo que genere valor, a traves de las buenas prácticas.
 </p>
 
 <!-- Sobre mí -->
 ## 👨🏻‍💻 Sobre mí
 
 - 🎓 Estudiante de quinto año de Ingeniería en Sistemas.
-- 💻 Apasionado por el desarrollo de software, las bases de datos y la tecnología.
-- 🚀 Creador de **DUBUBYTE**, una iniciativa tecnológica y de aprendizaje colaborativo.
-- 🔭 Actualmente desarrollando **DubuFlex**, un sistema de punto de venta.
+- 💻 Apasionado por el desarrollo de la tecnología, las bases de datos y la tecnología.
+- 🚀 Creador de **DUBUBYTE**, una iniciativa tecnológica y de aprendizaje de forma autodidacta y colaborativa.
 - 🌱 Aprendiendo sobre arquitectura de software, aplicaciones escalables y código limpio.
 - 🤖 Interesado en la inteligencia artificial, el procesamiento de lenguaje natural y LangChain.
-- 🗄️ Conocimientos en SQL Server, MySQL y administración de bases de datos.
+- 🗄️ Conocimientos en SQL Server, MySQL.
 - 🛠️ Experiencia en mantenimiento de computadoras, resolución de problemas e instalación de sistemas operativos.
 - 📊 Conocimientos en modelamiento de procesos y gestión de proyectos.
 - 🔐 Formación en auditoría ISO 27001 y seguridad de la información.
@@ -45,13 +44,14 @@
 
 <!-- Tecnologías -->
 <h2 align="center">
-  ⚡ Tecnologías y herramientas
+  💻 Tecnologías y conocimientos adquiridos
 </h2>
 
-<h3 align="center">Lenguajes de programación y desarrollo web</h3>
+<h3 align="center">Lenguajes de programación y desarrollo</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,cpp,py,js,html,css&perline=8" />
+  <img src="https://img.shields.io/badge/C%2523-953CAD?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI%2BPHJlY3Qgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIGZpbGw9IiM5NTNDQUQiIHJ4PSI2MCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xOTUuNDM2IDEwMC42NjhWMTE0LjE0MkgyMDguOTFWMTAwLjY2OEgyMTUuNjQ3VjExNC4xNDJIMjI5LjEyVjEyMC44NzlIMjE1LjY0N1YxMzQuMzUySDIyOS4xMlYxNDEuMDg5SDIxNS42NDdWMTU0LjU2M0gyMDguOTFWMTQxLjA4OUgxOTUuNDM2VjE1NC41NjNIMTg4LjY5OVYxNDEuMDg5SDE3NS4yMjZWMTM0LjM1MkgxODguNjk5VjEyMC44NzlIMTc1LjIyNlYxMTQuMTQySDE4OC42OTlWMTAwLjY2OEgxOTUuNDM2Wk0yMDguOTEgMTIwLjg3OUgxOTUuNDM2VjEzNC4zNTJIMjA4LjkxVjEyMC44NzlaIi8%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyMi4wMDEgMzNDMTU3LjE0NCAzMyAxODcuODI4IDUyLjA4NjMgMjA0LjI2MiA4MC40NTYxTDIwNC4xMDIgODAuMTgzTDE2Mi43NTMgMTAzLjk5MUMxNTQuNjA3IDkwLjE5NzcgMTM5LjY3MiA4MC44ODkyIDEyMi41NCA4MC42OTc1TDEyMi4wMDEgODAuNjk0NUM5NS44NzUgODAuNjk0NSA3NC42OTQ1IDEwMS44NzQgNzQuNjk0NSAxMjcuOTk5Qzc0LjY5NDUgMTM2LjU0MyA3Ni45NzIzIDE0NC41NTIgODAuOTMzNSAxNTEuNDY5Qzg5LjA4NzYgMTY1LjcwNCAxMDQuNDE2IDE3NS4zMDYgMTIyLjAwMSAxNzUuMzA2QzEzOS42OTMgMTc1LjMwNiAxNTUuMTA5IDE2NS41ODIgMTYzLjIyMiAxNTEuMTk1TDE2My4wMjUgMTUxLjU0TDIwNC4zMTEgMTc1LjQ1OEMxODguMDU3IDIwMy41ODggMTU3Ljc5NCAyMjIuNjE1IDEyMy4wNTkgMjIyLjk5NEwxMjIuMDAxIDIyM0M4Ni43NDYgMjIzIDU1Ljk3NTMgMjAzLjc5NiAzOS41ODIgMTc1LjI3NkMzMS41NzkxIDE2MS4zNTMgMjcgMTQ1LjIxMiAyNyAxMjcuOTk5QzI3IDc1LjUzMzQgNjkuNTMyMyAzMyAxMjIuMDAxIDMzWiIvPjwvc3ZnPg%3D%3D">
 </p>
 
 <h3 align="center">Desarrollo de software</h3>
