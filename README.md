@@ -50,7 +50,7 @@
 <h3 align="center">Lenguajes de programación y desarrollo</h3>
 
 <p align="center">
-    <img src="https://githubusercontent.com" height="48" alt="C#" />
+   [![My Skills](https://skillicons.dev/icons?i=js,css,wasm)](https://skillicons.dev)
 </p>
 
 
