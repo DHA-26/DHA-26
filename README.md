@@ -44,7 +44,7 @@
 
 <!-- Tecnologías -->
 <h2 align="center">
-  💻 Tecnologías y conocimientos adquiridos
+  💻 Tecnologías Conocidas 
 </h2>
 
 <h3 align="center">Lenguajes de programación y desarrollo</h3>
@@ -73,7 +73,7 @@
 <h3 align="center">Sistemas operativos y herramientas de desarrollo</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,obsidian&perline=10" />
+  <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,js,obsidian&perline=10" />
 </p>
 
 <h3 align="center">Herramientas adicionales</h3>
