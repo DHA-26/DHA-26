@@ -1,26 +1,25 @@
-
 <!-- Separador horizontal degradado -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <!-- Presentación -->
 <h1 align="center">
-  Hola 👋, soy Dénilson Aldahir Leal Gamarro
+  Hola 👋 Soy Dénilson Leal 
 </h1>
 
 <h3 align="center">
-  Estudiante de Ingeniería en Sistemas| Creador de DUBUBYTE (Emprendimiento Propio)
+  Estudiante de Ingeniería en Sistemas Y Creador de DUBUBYTE (Emprendimiento Propio)
 </h3>
 
 <!-- Animación de texto -->
 <p align="center">
   <a>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Desarrollo+de+Software;Administraci%C3%B3n+de+Bases+de+Datos;Inteligencia+Artificial;Construyendo+ideas+con+DUBUBYTE" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Desarrollo+de+Software;Administraci%C3%B3n+de+Bases+de+Datos;Elaboración De Proyectos;Construyendo+ideas+con+DUBUBYTE" alt="Texto animado" />
   </a>
 </p>
 
 <!-- Filosofía personal -->
 <h2 align="center">
-  💡 Transformando ideas en soluciones tecnológicas
+  💡 Transformando Ideas En Soluciones Tecnológicas
 </h2>
 
 <p align="center">
@@ -33,94 +32,16 @@
 ## 👨🏻‍💻 Sobre mí
 
 - 🎓 Estudiante de quinto año de Ingeniería en Sistemas.
-- 💻 Apasionado por el desarrollo de la tecnología, las bases de datos y la tecnología.
-- 🚀 Creador de **DUBUBYTE**, una iniciativa tecnológica y de aprendizaje de forma autodidacta y colaborativa.
+- 💻 Apasionado por el desarrollo de la tecnología, las bases de datos y la Arquitectura De Proyectos.
+- 🚀 Creador de **DUBUBYTE**, una iniciativa tecnológica y de aprendizaje de forma autodidacta y colaborativa: **https://github.com/DUBUBYTE**
 - 🌱 Aprendiendo sobre arquitectura de software, aplicaciones escalables y código limpio.
-- 🤖 Interesado en la inteligencia artificial, el procesamiento de lenguaje natural y LangChain.
-- 🗄️ Conocimientos en SQL Server, MySQL.
+- 🤖 Interesado en la inteligencia artificial y el procesamiento de lenguaje natural.
+- 🗄️ Conocimientos en SQL Server, MySQL y arquitecturas de proyectos. 
 - 🛠️ Experiencia en mantenimiento de computadoras, resolución de problemas e instalación de sistemas operativos.
 - 📊 Conocimientos en modelamiento de procesos y gestión de proyectos.
 - 🔐 Formación en auditoría ISO 27001 y seguridad de la información.
 - 🤝 Creo en el trabajo en equipo, el aprendizaje continuo y el intercambio de conocimientos.
 - 📫 Contacto: **denilsonleal3887@gmail.com**
-
-<!-- Tecnologías -->
-<h2 align="center">
-  💻 Tecnologías Conocidas 
-</h2>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css" alt="My Skills" />
-     <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,,obsidian&perline=12" />
-  </a>
-</p>
-
-
-
-
-<h3 align="center">Sistemas operativos</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,js,obsidian&perline=10" />
-</p>
-
-<h3 align="center">Herramientas adicionales</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/GNS3-0097D7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Bizagi-FF6600?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-</p>
-
-<!-- Conocimientos profesionales -->
-## 🧠 Conocimientos profesionales
-
-| Área | Conocimientos |
-| :--- | :--- |
-| 💻 Desarrollo de software | CRUD, gestores de tareas y aplicaciones web |
-| 🗄️ Bases de datos | SQL Server, MySQL y administración de datos |
-| 🏗️ Arquitectura de software | Lógica de negocio, modularidad y código reutilizable |
-| 🤖 Inteligencia artificial | Procesamiento de lenguaje natural con Python y chatbots con LangChain |
-| 🔐 Seguridad de la información | Fundamentos de auditoría ISO 27001 |
-| 📋 Gestión de proyectos | Scrum y organización de proyectos |
-| 📊 Procesos de negocio | Modelamiento de procesos con Bizagi |
-| 🛠️ Soporte técnico | Mantenimiento de computadoras y resolución de incidencias |
-| 🌐 Redes | Instalación de redes y conocimientos fundamentales |
-| 🖥️ Virtualización | Máquinas virtuales, imágenes ISO y sistemas operativos |
-
-<!-- Proyectos -->
-<h2 align="center">
-  🚀 Proyectos e iniciativas
-</h2>
-
-### 🐻 DUBUBYTE
-
-Una iniciativa tecnológica y de aprendizaje colaborativo enfocada en conectar estudiantes, compartir conocimientos y crecer juntos.
-
-> Estudiar solo no significa estar solo.
-
-**Filosofía:** Compartimos. Aprendemos. Crecemos.
-
-### 🛒 DubuFlex
-
-Sistema de punto de venta (POS) enfocado en la gestión empresarial, la arquitectura de software, la modularidad y la reutilización de las reglas de negocio.
-
-Su propósito es proporcionar una solución tecnológica adaptable a diferentes necesidades comerciales.
-
-**Estado:** En desarrollo.
-
-### 📦 OsiMarket
-
-Sistema de gestión de supermercados que integra el desarrollo de software, las bases de datos y la tecnología NFC.
-
-**Tecnologías:** React, FastAPI, SQL Server, Arduino y NFC.
-
-[Ver repositorio](https://github.com/DHA-26/SUPERMERCADO)
 
 <!-- Experiencia profesional -->
 ## 💼 Experiencia y habilidades profesionales
@@ -135,6 +56,82 @@ Sistema de gestión de supermercados que integra el desarrollo de software, las 
 - Coordinación y toma de decisiones.
 - Análisis jurídico y resolución de problemas.
 
+<!-- Tecnologías -->
+<h2 align="center">
+  💻 Tecnologías Conocidas 
+</h2>
+
+<!--Herramientas tecnologicas> </!-->
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,html,css,react,python,cpp,cs,dotnet,matlab,mysql,postgres " alt="My Skills" />
+     <img src="https://skillicons.dev/icons?i=arduino,docker,gcp,git,github,npm" alt="My Skills" />
+  </a>
+</p>
+
+<h3 align="center">S.O Manejados</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu " alt="My Skills" />
+</p>
+
+<h3 align="center">Herramientas adicionales</h3>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+     <img src="https://skillicons.dev/icons?i=notion,visualstudio,vscode,supabase,obsidian" alt="My Skills" />
+     <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/gns3.svg" height="48"> 
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/virtualbox.svg" height="48">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/vmware-workstation-pro.svg" height="48">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/microsoft-office.svg" height="48">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/microsoft-word.svg" height="48">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/microsoft-excel.svg" height="48">
+  </a>
+</p>
+
+<!-- Conocimientos profesionales -->
+## 🧠 Conocimientos profesionales
+| Área | Conocimientos |
+| :--- | :--- |
+| 💻 Desarrollo de software | CRUD, Arquitectura de proyectos y aplicaciones web. |
+| 🗄️ Bases de datos | Administración de datos y proyección de datos. |
+| 🏗️ Arquitectura de software | Lógica de negocio, Modularidad y Código Reutilizable. 
+| 🤖 Inteligencia artificial | Procesamiento de lenguaje natural.
+| 🔐 Seguridad de la información | Fundamentos de auditoría ISO 27001.
+| 📋 Gestión de proyectos | Metodologias Agiles y Organización de proyectos.
+| 📊 Procesos de negocio | Modelamiento de procesos.
+| 🛠️ Soporte técnico | Mantenimiento de computadoras y resolución de incidencias.
+| 🌐 Redes | Conocimientos básicos.
+| 🖥️ Virtualización | Máquinas virtuales,ISO´S e Instlación de Sistemas operativos.
+
+<!-- Proyectos -->
+<h2 align="center">
+  🚀 Proyectos e iniciativas
+</h2>
+
+### 🐻 DUBUBYTE
+
+Nace de una idea la cual se dio una iniciativa de aprendizaje colaborativo enfocada en conectar estudiantes, compartir conocimientos y crecer juntos en base a proyectos. 
+
+**Filosofía:** Compartimos. Aprendemos. Crecemos.
+
+### 🛒 DubuFlex
+**Estado:** En desarrollo.
+
+Sistema de punto de venta (POS) enfocado en la gestión empresarial, la arquitectura de software, la modularidad y la reutilización de las reglas de negocio.
+El propósito es proporcionar una solución tecnológica adaptable a diferentes necesidades comerciales.
+
+----------------
+### 📦 OsiMarket
+
+**Estado:** Finalizado
+
+Sistema de gestión de supermercados que integra el desarrollo de software, las bases de datos y la tecnología NFC.
+
+**Tecnologías:** React, FastAPI, SQL Server, Arduino y NFC.
+
+[Ver repositorio de proyecto](https://github.com/DHA-26/SUPERMERCADO)
+
+
 <!-- Educación y formación -->
 ## 🎓 Formación académica y profesional
 
@@ -144,48 +141,23 @@ Sistema de gestión de supermercados que integra el desarrollo de software, las 
 - Bootcamp de Auditor ISO 27001.
 - Modelamiento de procesos con Bizagi.
 - Fundamentos de procesamiento de lenguaje natural con Python.
-- Desarrollo de aplicaciones de inteligencia artificial con LangChain: Chatbots.
-- Computación intermedia.
+- Desarrollo de aplicaciones de inteligencia artificial: Chatbots.
 - Diploma de mecanógrafo profesional.
 - Conferencia sobre evolución tecnológica.
-
-<!-- Estadísticas de GitHub -->
-<h2 align="center">
-  📊 Estadísticas de GitHub
-</h2>
-
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=DHA-26&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&locale=es" />
-      <br>
-      <img src="https://streak-stats.demolab.com?user=DHA-26&theme=tokyonight&hide_border=true&locale=es" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHA-26&theme=tokyonight&hide_border=true&langs_count=10&layout=compact&locale=es" />
-    </td>
-  </tr>
-</table>
-
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DHA-26&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" />
-</p>
 
 <!-- Objetivos personales -->
 ## 🎯 Mis objetivos
 
-- Construir sistemas escalables, eficientes y fáciles de mantener.
-- Desarrollar soluciones tecnológicas innovadoras.
+- Construir Sistemas Escalables, eficientes y fáciles de mantener. Lo mas importante hacerlo a la medida de los usuarios. 
 - Fortalecer mis conocimientos en arquitectura de software.
 - Crear proyectos útiles de código abierto.
 - Desarrollar soluciones de software con valor comercial.
-- Impulsar el crecimiento de DUBUBYTE como iniciativa tecnológica y educativa.
+- Impulsar el crecimiento de DUBUBYTE como iniciativa: Autodidacta, Técnologica y comercial.
 - Continuar aprendiendo y compartiendo conocimientos.
 
 <!-- Contacto -->
 <h2 align="center">
-  🤝 Conecta conmigo
+  🤝 Mis Redes para contactar conmigo
 </h2>
 
 <p align="center">
