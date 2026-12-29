@@ -49,12 +49,10 @@
   💻 Tecnologías Conocidas 
 </h2>
 
-<h3 align="center">Lenguajes de programación y desarrollo</h3>
-
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,html,css" alt="My Skills" />
-     <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,js,obsidian&perline=10" />
+     <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,,obsidian&perline=12" />
   </a>
 </p>
 
