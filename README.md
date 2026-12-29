@@ -12,9 +12,7 @@
 
 <!-- Animación de texto -->
 <p align="center">
-  <a>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Desarrollo+de+Software;Administraci%C3%B3n+de+Bases+de+Datos;Elaboración De Proyectos;Construyendo+ideas+con+DUBUBYTE" alt="Texto animado" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Desarrollo+de+Software;Administraci%C3%B3n+de+Bases+de+Datos;Elaboraci%C3%B3n+De+Proyectos;Construyendo+ideas+con+DUBUBYTE" alt="Texto animado" />
 </p>
 
 <!-- Filosofía personal -->
