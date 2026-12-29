@@ -52,25 +52,14 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,html,css" alt="My Skills" />
+     <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,js,obsidian&perline=10" />
   </a>
 </p>
 
 
 
-<h3 align="center">Desarrollo de software</h3>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,fastapi,vite,nodejs&perline=8" />
-</p>
-
-<h3 align="center">Bases de datos</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-</p>
-
-<h3 align="center">Sistemas operativos y herramientas de desarrollo</h3>
+<h3 align="center">Sistemas operativos</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,mint,ubuntu,git,github,vscode,visualstudio,arduino,js,obsidian&perline=10" />
