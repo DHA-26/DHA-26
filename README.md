@@ -153,33 +153,12 @@ Sistema de gestión de supermercados que integra el desarrollo de software, las 
 - Impulsar el crecimiento de DUBUBYTE como iniciativa: Autodidacta, Técnologica y comercial.
 - Continuar aprendiendo y compartiendo conocimientos.
 
-<!-- Contacto -->
-<h2 align="center">
-  🤝 Mis Redes para contactar conmigo
-</h2>
 
-<p align="center">
-  <a href="https://github.com/DHA-26">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:denilsonleal3887@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<!-- Contador de visitas -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DHA-26&label=Visitas%20al%20perfil&color=00c9ff&style=for-the-badge" />
-</p>
 
 <!-- Frase personal -->
 <h3 align="center">
   "Aprender. Construir. Compartir. Crecer."
 </h3>
-
-<p align="center">
-  💙 Impulsado por la curiosidad, la dedicación y DUBUBYTE.
-</p>
 
 <!-- Separador horizontal degradado -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
